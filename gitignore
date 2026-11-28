@@ -1,0 +1,59 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# WordPress configuration
+wp-config.php
+wp-config-*.php
+wp-config.php.*
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+
+# n8n private data
+.n8n/
+private-workflows/
+executions/
+execution-data/
+
+# Customer data and exports
+customer-data/
+private/
+exports/
+*.csv
+
+# Logs
+*.log
+logs/
+debug.log
+
+# Backups
+backups/
+*.bak
+*.backup
+*.backup-*
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
