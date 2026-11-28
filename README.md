@@ -162,7 +162,7 @@ smartenquiry-ai-lead-management-n8n/
 Working end-to-end prototype with production webhook connectivity.
 
 Further security hardening, reliability improvements and operational monitoring are recommended before unrestricted commercial deployment.
-
+![SmartEnquiry System Architecture](assets/architecture.png)
 ## Author
 
 Jayantha Kumara
